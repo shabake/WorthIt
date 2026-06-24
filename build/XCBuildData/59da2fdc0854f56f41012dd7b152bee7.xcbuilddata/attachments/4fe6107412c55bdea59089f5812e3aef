@@ -1,0 +1,26 @@
+{
+  "" : {
+    "const-values" : "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/WorthItWidgetExtension-primary.swiftconstvalues",
+    "dependencies" : "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/WorthItWidgetExtension-primary.d",
+    "diagnostics" : "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/WorthItWidgetExtension-primary.dia",
+    "emit-module-dependencies" : "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/WorthItWidgetExtension-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/WorthItWidgetExtension-primary-emit-module.dia",
+    "pch" : "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/WorthItWidgetExtension-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/WorthItWidgetExtension-primary.swiftdeps"
+  },
+  "/Users/mac/Desktop/Project/WorthIt/WorthItWidget/WorthItWidget.swift" : {
+    "index-unit-output-path" : "/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/WorthItWidget.o",
+    "llvm-bc" : "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/WorthItWidget.bc",
+    "object" : "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/WorthItWidget.o"
+  },
+  "/Users/mac/Desktop/Project/WorthIt/WorthItWidget/WorthItWidgetBundle.swift" : {
+    "index-unit-output-path" : "/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/WorthItWidgetBundle.o",
+    "llvm-bc" : "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/WorthItWidgetBundle.bc",
+    "object" : "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/WorthItWidgetBundle.o"
+  },
+  "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/mac/Desktop/Project/WorthIt/build/WorthIt.build/Release-iphoneos/WorthItWidgetExtension.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  }
+}
